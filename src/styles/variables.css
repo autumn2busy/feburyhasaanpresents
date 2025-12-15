@@ -1,0 +1,31 @@
+:root {
+  /* Color Palette */
+  --color-primary: #E07A5F; /* Terracotta/Deep Peach */
+  --color-primary-light: #F4DCD6; /* Soft Peach */
+  --color-secondary: #F2CC8F; /* Muted Gold */
+  --color-bg: #FAF9F6; /* Off-white/Cream */
+  --color-surface: #FFFFFF;
+  --color-text-main: #2D2A26; /* Charcoal */
+  --color-text-muted: #6D6A66;
+  --color-accent: #81B29A; /* IP/Wellness Green */
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Outfit', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Transitions */
+  --transition-fast: 0.3s ease;
+  --transition-slow: 0.6s ease-in-out;
+  
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
